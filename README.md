@@ -10,6 +10,6 @@ The page with links to all my games: https://novka188.github.io/
 
 ## Add a game
 
-In `index.html`, copy one `<li>` and change its name, text and links.
+In `index.html`, copy one `<li>` and change its name and links.
 
 The page is a single HTML file with no build step. GitHub Pages publishes every push to `main`.
