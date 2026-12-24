@@ -10,12 +10,6 @@ The page with links to all my games: https://novka188.github.io/
 
 ## Add a game
 
-1. Put a picture of it in `img/`.
-2. In `index.html`, copy one `<article>` and change its class, picture, texts and links.
-3. In `style.css`, copy the lines of one game and give the new class its colours and font.
+In `index.html`, copy one `<li>` and change its name, text and links.
 
-The page is plain HTML and CSS, with no build step. GitHub Pages publishes every push to `main`.
-
-## Fonts
-
-Caveat, Pixelify Sans, Barlow and Barlow Condensed, under the SIL Open Font License. The licence texts are in `fonts/`.
+The page is a single HTML file with no build step. GitHub Pages publishes every push to `main`.
